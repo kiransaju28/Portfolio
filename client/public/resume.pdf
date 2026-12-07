@@ -1,0 +1,144 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 2446 >>
+stream
+0.945 0.353 0.188 rg 0 784 612 8 re f
+BT
+1 0 0 1 72 726 Tm
+/F1 24 Tf
+0.063 0.102 0.094 rg
+(Kiran Varghese Saju) Tj
+/F2 11 Tf
+0 -22 Td
+0 0.706 0.608 rg
+(Software Engineer - Fintech) Tj
+ET
+0.945 0.353 0.188 rg
+72 704 468 3 re f
+BT
+1 0 0 1 72 690 Tm
+0 -15 Td
+/F2 9 Tf
+0.945 0.353 0.188 rg
+(Placeholder resume - replace this file with your real PDF.) Tj
+0 -20 Td
+/F1 10 Tf
+0.063 0.102 0.094 rg
+(PROFILE) Tj
+0 -15 Td
+/F2 10 Tf
+0.32 0.36 0.35 rg
+(Software engineer focused on reliable backend systems and clear financial products.) Tj
+0 -20 Td
+/F1 10 Tf
+0.063 0.102 0.094 rg
+(EXPERIENCE) Tj
+0 -15 Td
+/F1 10 Tf
+0.063 0.102 0.094 rg
+(Software Engineer - Placeholder Company \(2024 - Present\)) Tj
+0 -15 Td
+/F2 10 Tf
+0.32 0.36 0.35 rg
+(Built and maintained APIs for a wallet product; improved reconciliation and auditability.) Tj
+0 -15 Td
+/F1 10 Tf
+0.063 0.102 0.094 rg
+(Software Engineering Intern - Placeholder Startup \(2023\)) Tj
+0 -15 Td
+/F2 10 Tf
+0.32 0.36 0.35 rg
+(Worked across the stack on internal tools, test coverage, and reporting workflows.) Tj
+0 -20 Td
+/F1 10 Tf
+0.063 0.102 0.094 rg
+(PROJECTS) Tj
+0 -15 Td
+/F1 10 Tf
+0.063 0.102 0.094 rg
+(Ledgerline - double-entry ledger API) Tj
+0 -15 Td
+/F2 10 Tf
+0.32 0.36 0.35 rg
+(Node.js, Express, PostgreSQL, Redis. Idempotent transfers and reconciliation.) Tj
+0 -15 Td
+/F1 10 Tf
+0.063 0.102 0.094 rg
+(Spendwise - budgeting dashboard) Tj
+0 -15 Td
+/F2 10 Tf
+0.32 0.36 0.35 rg
+(React, Vite, Node.js, MongoDB. Cash-flow forecasting for freelancers.) Tj
+0 -15 Td
+/F1 10 Tf
+0.063 0.102 0.094 rg
+(Signal - card activity monitoring) Tj
+0 -15 Td
+/F2 10 Tf
+0.32 0.36 0.35 rg
+(Python, FastAPI, MongoDB, Docker. Rules-based scoring and alerting.) Tj
+0 -20 Td
+/F1 10 Tf
+0.063 0.102 0.094 rg
+(SKILLS) Tj
+0 -15 Td
+/F2 10 Tf
+0.32 0.36 0.35 rg
+(JavaScript / TypeScript, React, Node.js, Express, Python, SQL, MongoDB,) Tj
+0 -15 Td
+/F2 10 Tf
+0.32 0.36 0.35 rg
+(PostgreSQL, Docker, Git, REST APIs, testing, data modelling.) Tj
+0 -20 Td
+/F1 10 Tf
+0.063 0.102 0.094 rg
+(EDUCATION) Tj
+0 -15 Td
+/F2 10 Tf
+0.32 0.36 0.35 rg
+(B.Tech in Computer Science - [University], [Year]) Tj
+0 -20 Td
+/F1 10 Tf
+0.063 0.102 0.094 rg
+(CONTACT) Tj
+0 -15 Td
+/F2 10 Tf
+0.32 0.36 0.35 rg
+(kiran@example.com  |  github.com/kiran-v-saju  |  linkedin.com/in/kiran-v-saju) Tj
+ET
+0.945 0.353 0.188 rg
+0 0 612 8 re f
+0.063 0.102 0.094 rg 72 48 468 1 re f
+BT 1 0 0 1 72 38 Tm /F2 8 Tf 0.32 0.36 0.35 rg
+(Kiran Varghese Saju - resume placeholder) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000002749 00000 n 
+0000002824 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+2894
+%%EOF
